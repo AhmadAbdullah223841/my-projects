@@ -28,7 +28,7 @@ A curated index of live web deployments spanning **hardware commerce**, **circul
 | `NODE-01` | **Khan Electroshop** | [khanelectro.freehosting.dev](https://khanelectro.freehosting.dev) | Electronic components, modules & hardware storefront | `LIVE` |
 | `NODE-02` | **E-Waste Management** | [ewaste.wuaze.com](https://ewaste.wuaze.com) | Responsible disposal, recovery & hazardous-node tracking | `LIVE` |
 | `NODE-03` | **Neon Tube** | [lastneontubeadvancekd37093.wuaze.com](https://lastneontubeadvancekd37093.wuaze.com) | Atmospheric light-field showcase & signage interface | `LIVE` |
-| `NODE-04` | **Student Management System** | [https://studentkd63.wuaze.com](https://studentkd63.wuaze.com) | Academic roster, records & administrative portal | `LIVE` |
+| `NODE-04` | **Student Management System** | [studentkd63.wuaze.com](https://studentkd63.wuaze.com) | Academic roster, records & administrative portal | `LIVE` |
 
 ---
 
