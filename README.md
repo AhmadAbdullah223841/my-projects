@@ -7,7 +7,7 @@
 
 [![Architecture](https://img.shields.io/badge/ARCHITECTURE-BLADE__RUNNER__2049-d97706?style=for-the-badge&labelColor=090b10)](#)
 [![Telemetry](https://img.shields.io/badge/TELEMETRY-NOMINAL-0ea5e9?style=for-the-badge&labelColor=090b10)](#)
-[![Uptime]([https://img.shields.io/badge/NODES-4%20ACTIVE-f97316?style=for-the-badge&labelColor=090b10](https://dreamimaginations.com/wp-content/uploads/2024/05/Vivid-Neon-Lights-of-Cyberpunk-City-AI-Artwork-2_1.jpg))](#)
+[![Uptime](https://img.shields.io/badge/NODES-4%20ACTIVE-f97316?style=for-the-badge&labelColor=090b10)](#)
 
 </div>
 
